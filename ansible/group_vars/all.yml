@@ -1,0 +1,4 @@
+---
+summary_file: /out/summary.json
+page_file: /var/www/html/index.html
+site_file: /etc/nginx/sites-enabled/default

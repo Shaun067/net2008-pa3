@@ -1,0 +1,3 @@
+<h1>Access log summary</h1>
+<p>Student {{ student_id_last4 }}</p>
+<p>total_requests: {{ (summary.content | b64decode | from_json).total_requests }}</p>
